@@ -91,7 +91,7 @@
     .message-bar p { margin: 0; }
 
     /* Sections */
-    section.block { padding: 48px 0 8px; }
+    section.block { padding: 48px 0 8px; scroll-margin-top: 66px; }
     .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
     .section-head h2 { font-size: 24px; font-weight: 600; letter-spacing: -.01em; margin: 0; }
     .section-head a { font-size: 14px; font-weight: 600; white-space: nowrap; }
@@ -205,12 +205,12 @@
   <div class="hero">
     <div class="wrap">
       <h1>How can we help?</h1>
-      <div class="searchbox" id="searchbox">
+      <form class="searchbox" id="searchbox" role="search">
         <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <label class="sr-only" for="article-search" style="position:absolute;left:-9999px">Search TensorPass support</label>
-        <input id="article-search" type="search" placeholder="Search TensorPass support" autocomplete="off">
+        <input id="article-search" type="search" placeholder="Search TensorPass support" autocomplete="off" enterkeyhint="search">
         <button class="search-clear" id="search-clear" type="button" aria-label="Clear search">&times;</button>
-      </div>
+      </form>
       <div class="popular">
         <span>Popular:</span>
         <button type="button" data-query="reset password">Reset password</button>

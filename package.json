@@ -1,0 +1,1 @@
+{"description":"A support help center that answers from public FAQ articles through AI Connect.","name":"aiconnect-support-help-center","private":true,"scripts":{"start":"python3 -m http.server 4173","test":"node --test"},"type":"module","version":"1.0.0"}
