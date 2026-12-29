@@ -95,11 +95,15 @@ function openArticle(id) {
 showAll();
 
 searchInput.addEventListener("input", () => runSearch(searchInput.value));
-searchbox.addEventListener("submit", (event) => {
+function submitSearch(event) {
   event.preventDefault();
   runSearch(searchInput.value);
   searchInput.blur();
   document.querySelector("#faq").scrollIntoView({ behavior: "smooth" });
+}
+searchbox.addEventListener("submit", submitSearch);
+searchInput.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") submitSearch(event);
 });
 
 clearButton.addEventListener("click", () => {
